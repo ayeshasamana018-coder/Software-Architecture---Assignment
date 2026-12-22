@@ -1,0 +1,22 @@
+[2026-12-21 12:33:33]15 parcels loaded from data/parcels.txt
+[2026-12-21 12:33:33]15 customers loaded from data/customers.txt
+[2026-12-21 12:33:43]Depot Workerprocesses customer1:ParcelC101collected byJohn Brown,fee £7.40
+[2026-12-21 12:33:44]Depot Workerprocesses customer2:ParcelC200collected byMary Smith,fee £7.40
+[2026-12-21 12:33:44]Depot Workerprocesses customer3:ParcelX59collected bySue Jones,fee £3.15
+[2026-12-21 12:33:44]Depot Workerprocesses customer4:ParcelC45collected byTim Baker,fee £13.00
+[2026-12-21 12:33:44]Depot Workerprocesses customer5:ParcelC105collected byBrian Hunter,fee £20.70
+[2026-12-21 12:33:44]Depot Workerprocesses customer6:ParcelC112collected byAisha Patel,fee £8.25
+[2026-12-21 12:33:44]Depot Workerprocesses customer7:ParcelX210collected byDavid Okafor,fee £12.06
+[2026-12-21 12:33:45]Depot Workerprocesses customer8:ParcelC88collected byEmma Wilson,fee £4.80
+[2026-12-21 12:33:45]Depot Workerprocesses customer9:ParcelX73collected byLiam O'Connor,fee £7.02
+[2026-12-21 12:33:45]Depot Workerprocesses customer10:ParcelC415collected byGrace Mwangi,fee £28.40
+[2026-12-21 12:33:45]Depot Workerprocesses customer11:ParcelX120collected byOliver Chen,fee £1.31
+[2026-12-21 12:33:45]Depot Workerprocesses customer12:ParcelC250collected bySophie Turner,fee £10.90
+[2026-12-21 12:33:45]Processing failed: ParcelC999not found forRavi Sharma
+[2026-12-21 12:33:46]Depot Workerprocesses customer14:ParcelX301collected byHannah Lee,fee £4.41
+[2026-12-21 12:33:46]Processingfailed: ParcelC101already collected
+[2026-12-21 12:33:46]Processing failed: the customer queue is empty
+[2026-12-21 12:33:46]Processing failed: the customer queue is empty
+[2026-12-21 12:33:46]Processing failed: the customer queue is empty
+[2026-12-21 12:33:46]Processing failed: the customer queue is empty
+[2026-12-21 12:34:34]End of day: report written to report.txt

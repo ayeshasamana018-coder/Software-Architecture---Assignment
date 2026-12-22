@@ -1,0 +1,26 @@
+=== END OF DAY REPORT ===
+
+COLLECTED PARCELS:
+  C101  fee: £7.40
+  C105  fee: £20.70
+  C200  fee: £7.40
+  C45  fee: £13.00
+  X59  fee: £3.15
+  C112  fee: £8.25
+  X210  fee: £12.06
+  C88  fee: £4.80
+  X73  fee: £7.02
+  C415  fee: £28.40
+  X120  fee: £1.31
+  C250  fee: £10.90
+  X301  fee: £4.41
+
+UNCOLLECTED PARCELS:
+  C307  weight: 3.0  dimensions: 1.0x1.0x1.0  days in depot: 0
+  C99  weight: 20.0  dimensions: 5.0x2.0x1.0  days in depot: 14
+
+SUMMARY:
+Total parcels: 15
+Collected: 13
+Uncollected: 2
+Total fees collected: £128.80
